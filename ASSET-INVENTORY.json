@@ -1,0 +1,78 @@
+{
+  "review_date": "2026-10-28",
+  "scope": "Current static prototype; not legal clearance",
+  "assets": [
+    {
+      "name": "premium-rings",
+      "origin": "Generated for this project with built-in OpenAI ImageGen in this conversation",
+      "web": "dist/assets/premium-rings.webp",
+      "original": "source-images/premium-rings.png",
+      "sha256": "55b0821af11bf120377bb12d0d69f244e869e03546793475b8332b61c21e5bed"
+    },
+    {
+      "name": "fitting-puzzle",
+      "origin": "Generated for this project with built-in OpenAI ImageGen in this conversation",
+      "web": "dist/assets/fitting-puzzle.webp",
+      "original": "source-images/fitting-puzzle.png",
+      "sha256": "d23a99e4a9938f392418aeb195e567945ed10b26a5840bcc8ad7a27e704c3393"
+    },
+    {
+      "name": "premium-flowers",
+      "origin": "Generated for this project with built-in OpenAI ImageGen in this conversation",
+      "web": "dist/assets/premium-flowers.webp",
+      "original": "source-images/premium-flowers.png",
+      "sha256": "4a34959ae1a8f99044bd7ad2808cbe17182da5e8c26315f39278263fe269d926"
+    },
+    {
+      "name": "chocolate",
+      "origin": "Generated for this project with built-in OpenAI ImageGen in this conversation",
+      "web": "dist/assets/chocolate.webp",
+      "original": "source-images/chocolate.png",
+      "sha256": "7705fac4d98c28fdf10eb41e05f811b75bda5d9a3d968ed9b4af4667c6340d56"
+    },
+    {
+      "name": "falling-gifts",
+      "origin": "Generated for this project with built-in OpenAI ImageGen in this conversation",
+      "web": "dist/assets/falling-gifts.webp",
+      "original": "source-images/falling-gifts.png",
+      "sha256": "36c7e7ba75ab7a03a5a098899b3cd861d6ce2856442f15c394f215b917accb4b"
+    },
+    {
+      "name": "gifts-rotation-v2",
+      "origin": "Edited from the project-generated gifts rotation strip with built-in OpenAI ImageGen in this conversation",
+      "web": "dist/assets/gifts-rotation.png",
+      "original": "source-images/gifts-rotation-v2.png",
+      "sha256": "7193faa94d450c2656f4da3150be087c674497497158a106dd8406bdc0454929"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Inter",
+      "license": "SIL OFL 1.1",
+      "notice": "dist/licenses/Inter-OFL.txt"
+    },
+    {
+      "name": "Syne",
+      "license": "SIL OFL 1.1",
+      "notice": "dist/licenses/Syne-OFL.txt"
+    }
+  ],
+  "icons": [
+    {
+      "name": "Feather-style adaptations",
+      "license": "MIT",
+      "notice": "dist/licenses/Feather-MIT.txt"
+    },
+    {
+      "name": "Lucide-style adaptations",
+      "license": "ISC / MIT",
+      "notice": "dist/licenses/Lucide-ISC-MIT.txt"
+    }
+  ],
+  "place_data": {
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL",
+    "attribution": "https://www.openstreetmap.org/copyright"
+  },
+  "trademark_status": "Not cleared. Similar app uses Better Husband in store descriptions. Keep project name provisional."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Daily Devotion",
+  "short_name": "Daily Devotion",
+  "description": "Constancia, dedicación y amor. Cuida tu relación cada día.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#17191c",
+  "theme_color": "#17191c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
